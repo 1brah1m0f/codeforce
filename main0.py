@@ -4,4 +4,4 @@ if min(g, c, l) >= 80 and max(g, c, l) <= 100:
         print("check again")
     else:
         a = sorted(list([g, c, l]))
-        print(a[1])
+        print("Final {}".format(a[1]))
